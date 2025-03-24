@@ -7,7 +7,7 @@
 
 <img src="wiki/Graph-Data-Output.svg" width="80%" valign="middle" />
 
-- (work in progress)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+- Entities<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 
 <img src="wiki/Self-Writing-Data-Schema.svg" width="80%" valign="middle" />
 

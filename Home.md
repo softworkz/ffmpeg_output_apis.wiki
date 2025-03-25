@@ -5,23 +5,39 @@
 This is a collection of efforts in improving output and presentation of FFmpeg.  
 It covers the following areas:
 
-### 1. AVTextFormat API
+### 1 AVTextFormat API
 
 Reshaping the "writers api" (ffprobe output) into an independent and re-usable API within FFmpeg.
 
 **STATUS:** Completed, pending merge; available here: https://github.com/ffstaging/FFmpeg/pull/52
 
 
-### 2. YAML Output Format
+### 2 YAML Output Format
 
 Implement a new TextFormatter for creating YAML output.
 
 **STATUS:** Ready for submission once (1) is meged
 
 
-### 3. Filtergraph Data Output
+### 3 Execution Graph Output
+### 3.1 As Formatted Data
 
-Feature for outputting filtergraph details in machine-readable formats (like those that FFprobe includes), using the new AVTextFormat API (1)
+Feature for outputting filtergraph and other details in machine-readable formats (like those that FFprobe includes), using the new AVTextFormat API (1)
+
+- [Execution Graph Entities](Execution-Graph-Entities)
+- Example Outputs
+  - ...json
+
+### 3.2 As Diagram
+
+Feature for outputting filtergraph and other details in machine-readable formats (like those that FFprobe includes), using the new AVTextFormat API (1)
+
+- [Translating To Diagram](Translating-to-Diagram)
+- Examples
+  - [Graphs Example1](Graphs-Example1)
+  - [Graphs Example2](Graphs-Example2)
+  - [Graphs Example3](Graphs-Example3)
+  - [Graphs Example3 with Link Coloring](Graphs-Example3%20-Link-Coloring)
 
 **STATUS:** Mostly done, some details need discussion
 
@@ -31,7 +47,7 @@ Feature for outputting filtergraph details in machine-readable formats (like tho
 **STATUS:** Exploration. Working prototype can generate Entity Relationship diagrams, and output some kind of schema information in all available output formats, but it cannot create real JSON or XSD schemas yet.
 
 
-## Questions
+## Questions?
 
 Feel free to open an issue or post on the FFmpeg Mailing list.
 

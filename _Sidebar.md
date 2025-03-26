@@ -7,16 +7,14 @@
 
 <img src="wiki/Writing-Graph-Data.svg" width="80%" valign="middle" />
 
-- Feature Spec<img src="wiki/trans.png" width="2" height="22" valign="bottom">
-    - [Execution Graph Entities](Execution-Graph-Entities)<img src="wiki/trans.png" width="2" height="26" valign="bottom">
-- Examples<img src="wiki/trans.png" width="2" height="26" valign="bottom">
+- [Execution Graph Entities](Execution-Graph-Entities)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+- Examples<img src="wiki/trans.png" width="2" height="22" valign="bottom">
     - [Data output Examples](https://github.com/softworkz/ffmpeg_output_apis/tree/master/examples)<img src="wiki/trans.png" width="2" height="26" valign="bottom">
 
 <img src="wiki/Data-Visualization.svg" width="80%" valign="middle" />
 
-- Feature Spec<img src="wiki/trans.png" width="2" height="22" valign="bottom">
-    - [Translating Data to a Diagram](Translating-to-Diagram)<img src="wiki/trans.png" width="2" height="26" valign="bottom">
-- Examples<img src="wiki/trans.png" width="2" height="26" valign="bottom">
+- [Translating Data to a Diagram](Translating-to-Diagram)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+- Examples<img src="wiki/trans.png" width="2" height="22" valign="bottom">
   - [1 - Simple](Graphs-Example1)<img src="wiki/trans.png" width="2" height="26" valign="bottom">
   - [2 - Filtering and HWA](Graphs-Example2)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
   - [3 - Complex Graphs](Graphs-Example3)<img src="wiki/trans.png" width="2" height="22" valign="bottom">

@@ -32,7 +32,7 @@
   - [Graph Schema Diagram](Graphs-Schema-Diagram)<img src="wiki/trans.png" width="2" height="26" valign="bottom">
   - [FFprobe Schema Diagram](FFprobe-Schema-Diagram)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 
-<img src="wiki/Tests-&-Tryout.svg" width="80%" valign="middle" />
+<img src="wiki/Tests-and-Tryout.svg" width="80%" valign="middle" />
 
 - WIP (see [here](https://github.com/softworkz/ffmpeg_output_apis/tree/master/tests))<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 

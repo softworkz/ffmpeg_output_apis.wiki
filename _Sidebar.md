@@ -1,6 +1,10 @@
+<p align="center">
+  <img width="300" src="https://raw.githubusercontent.com/wiki/softworkz/ffmpeg_output_apis/FFmpeg-Output-APIs.svg">
+</p>
+
 <h3>
 
-<img src="wiki/FFmpeg-Output-APIs.svg" width="80%" valign="middle" />
+<img width="300" src="https://raw.githubusercontent.com/wiki/softworkz/ffmpeg_output_apis/FFmpeg-Output-APIs.svg">
 
 - [Home](Home)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 - [Concept of this Repo](Concept-of-this-Repo)<img src="wiki/trans.png" width="2" height="22" valign="bottom">

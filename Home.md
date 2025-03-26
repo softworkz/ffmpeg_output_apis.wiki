@@ -52,3 +52,6 @@ Feature for outputting filtergraph and other details in machine-readable formats
 Feel free to open an issue or post on the FFmpeg Mailing list.
 
 
+<p align="center">
+  <img width="300" src="https://raw.githubusercontent.com/gist/privatenumber/0b3db759ca8c90103360603ff3d49893/raw/light-dark-image.svg">
+</p>

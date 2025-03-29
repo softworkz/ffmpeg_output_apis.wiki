@@ -13,12 +13,14 @@
 <img src="wiki/Mermaid-Formatter.svg" width="80%" valign="middle" />
 
 - [Translating Data to a Diagram](Translating-to-Diagram)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
-- Examples<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+- Examples: Full HTML<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+  - [Simple](https://softworkz.github.io/ffmpeg_output_apis/1_nofilters_3_in_1_out.html)<img src="wiki/trans.png" width="2" height="26" valign="bottom">
+  - [Filtering and HWA](https://softworkz.github.io/ffmpeg_output_apis/2_hwa_qsv.html)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+  - [Complex Graphs](https://softworkz.github.io/ffmpeg_output_apis/3_complex_graphs.html)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+- Examples: GitHub Embedded<img src="wiki/trans.png" width="2" height="26" valign="bottom">
   - [Simple](Graphs-Example1)<img src="wiki/trans.png" width="2" height="26" valign="bottom">
   - [Filtering and HWA](Graphs-Example2)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
   - [Complex Graphs](Graphs-Example3)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
-  - [Simple &amp; Colored Links](Graphs-Example3%20-Link-Coloring)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
-  - [2 Hwa Qsv](2_hwa_qsv.html)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 
 
 <img src="wiki/Schema-Printing.svg" width="80%" valign="middle" />

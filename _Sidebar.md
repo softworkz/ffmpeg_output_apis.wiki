@@ -27,8 +27,8 @@
 
 - [Schema Self-Printing](Schema-Self-Printing)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 - Diagram Examples<img src="wiki/trans.png" width="2" height="22" valign="bottom">
-  - [Graph Schema Diagram](Graphs-Schema-Diagram)<img src="wiki/trans.png" width="2" height="26" valign="bottom">
-  - [FFprobe Schema Diagram](FFprobe-Schema-Diagram)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+  - [Graph Schema Diagram](https://softworkz.github.io/ffmpeg_output_apis/graph_schema.html)<img src="wiki/trans.png" width="2" height="26" valign="bottom">
+  - [FFprobe Schema Diagram](https://softworkz.github.io/ffmpeg_output_apis/ffprobe_schema.html)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 
 <img src="wiki/Tests-and-Tryout.svg" width="80%" valign="middle" />
 
